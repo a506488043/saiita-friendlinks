@@ -1,0 +1,196 @@
+.friendlink-application {
+    margin-top: 40px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+}
+
+.friendlink-application h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+}
+
+.friendlink-apply-row {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.friendlink-apply-row > .friendlink-form {
+    flex: 1;
+    min-width: 0;
+}
+
+.friendlink-apply-row > .my-site-info {
+    flex: 1;
+    min-width: 0;
+    padding: 28px 24px;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.my-site-info h4 {
+    margin: 0 0 18px 0;
+    color: #1a1a2e;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.my-site-info .site-details p {
+    margin: 0 0 14px 0;
+    line-height: 1.7;
+    color: #444;
+    font-size: 15px;
+}
+
+.my-site-info .site-details p:last-child {
+    margin-bottom: 0;
+}
+
+.my-site-info .site-details strong {
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+.my-site-info .site-details a {
+    color: #0073aa;
+    text-decoration: none;
+    font-weight: 500;
+    word-break: break-all;
+}
+
+.my-site-info .site-details a:hover {
+    text-decoration: underline;
+}
+
+.friendlink-form {
+    max-width: none;
+    margin: 0;
+}
+
+.form-row {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #0073aa, #005a87);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #005a87, #00415c);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 115, 170, 0.3);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.login-required {
+    text-align: center;
+    padding: 20px;
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    color: #856404;
+}
+
+.login-required a {
+    color: #0073aa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-required a:hover {
+    text-decoration: underline;
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .friendlink-application {
+        margin-top: 30px;
+        padding: 20px;
+    }
+
+    .friendlink-apply-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .friendlink-form {
+        max-width: 100%;
+    }
+
+    .friendlink-apply-row > .my-site-info {
+        padding: 20px;
+    }
+
+    .my-site-info h4 {
+        font-size: 18px;
+        margin-bottom: 14px;
+    }
+
+    .my-site-info .site-details p {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .submit-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
